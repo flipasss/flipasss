@@ -1,4 +1,4 @@
-# Hello World! I'm Andrea :)
+# Hello World! I'm Andy :)
 
 ### Application Developer · Curious Builder · Always Learning
 
@@ -12,7 +12,7 @@ I'm currently completing my apprenticeship in application development and spendi
 
 What I enjoy most is starting with an idea or a problem and gradually turning it into something that actually works.
 
-Right now, I'm especially interested in becoming stronger in **software and backend development** and getting more hands-on experience with **AI and machine learning**.
+Right now, I'm especially interested in becoming stronger in **software and backend development** and getting more hands-on experience with **AI / ML**.
 
 ---
 
@@ -29,10 +29,10 @@ Right now, I'm especially interested in becoming stronger in **software and back
 
 ## Currently
 
-- Completing my apprenticeship in application development
-- Improving my skills in backend and software development
+- Completing my apprenticeship
+- Improving my skills
 - Building small projects outside of work to learn through practice
-- Exploring AI and machine learning
+- Exploring AI / ML
 - Working on my personal developer portfolio
 
 ---
