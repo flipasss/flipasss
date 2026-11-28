@@ -6,7 +6,7 @@ I like figuring out how things work, turning ideas into something functional, an
 
 ---
 
-## 🌿 Developer Snapshot
+## Developer Snapshot
 
 I'm currently completing my apprenticeship in application development and spending a lot of my time working with software, automation, backend development, and cloud technologies.
 
@@ -16,7 +16,7 @@ Right now, I'm especially interested in becoming stronger in **software and back
 
 ---
 
-## 💻 Tech Stack
+## Tech Stack
 
 ![C#](https://img.shields.io/badge/C%23-0A3323?style=for-the-badge&logo=csharp&logoColor=F5F1D8)
 ![.NET](https://img.shields.io/badge/.NET-0A3323?style=for-the-badge&logo=dotnet&logoColor=F5F1D8)
@@ -27,7 +27,7 @@ Right now, I'm especially interested in becoming stronger in **software and back
 
 ---
 
-## 🌱 Currently
+## Currently
 
 - Completing my apprenticeship in application development
 - Improving my skills in backend and software development
@@ -37,7 +37,7 @@ Right now, I'm especially interested in becoming stronger in **software and back
 
 ---
 
-## ✨ Projects
+## Projects
 
 I'm currently building a collection of smaller projects where I can try out different technologies and ideas.
 
@@ -57,7 +57,7 @@ Short description.
 
 ---
 
-## 🎨 Beyond Code
+## Beyond Code
 
 Code isn't my only creative outlet.
 
@@ -65,7 +65,7 @@ Outside of development, I have many hobbies and always enjoy trying out new inte
 
 ---
 
-## 🔗 Portfolio
+## Portfolio
 
 I'm currently building my personal developer portfolio, where I'll share more about my experience, projects, skills, and creative work.
 
